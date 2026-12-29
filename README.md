@@ -1,5 +1,7 @@
 # KGIS Workday 報加班 Skill
 
+> **English summary:** An unofficial AI skill for Workday time tracking: find unreported overtime, file overtime requests, split time blocks, submit the weekly timesheet and check leave balances. It asks for confirmation before submitting. Not an official KGI or Workday tool; check that your company allows AI tools to read Workday pages.
+
 讓 AI 幫你處理 Workday 的工時：找出漏報的加班、申請加班、切分工時、提交整週工時、查休假結餘。送出前都會先給你確認。
 
 這是同事自製的工具，不是凱基或 Workday 的官方工具。
